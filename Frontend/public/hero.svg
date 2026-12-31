@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" font-family="Inter, system-ui, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef2ff"/>
+      <stop offset="1" stop-color="#fdf4ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="440" fill="url(#bg)"/>
+  <circle cx="520" cy="70" r="90" fill="#c7d2fe" opacity=".45"/>
+  <circle cx="70" cy="400" r="110" fill="#fbcfe8" opacity=".35"/>
+
+  <!-- board -->
+  <rect x="150" y="50" width="300" height="190" rx="14" fill="#fff" stroke="#e0e7ff" stroke-width="3"/>
+  <rect x="150" y="50" width="300" height="40" rx="14" fill="#4f46e5"/>
+  <rect x="150" y="76" width="300" height="14" fill="#4f46e5"/>
+  <text x="172" y="77" fill="#fff" font-size="16" font-weight="700">Sprint Week</text>
+  <g font-size="11" fill="#64748b" font-weight="600">
+    <text x="178" y="112">MON</text><text x="236" y="112">TUE</text><text x="294" y="112">WED</text><text x="352" y="112">THU</text><text x="408" y="112">FRI</text>
+  </g>
+  <rect x="170" y="122" width="48" height="34" rx="7" fill="#16a34a"/>
+  <rect x="228" y="122" width="48" height="58" rx="7" fill="#16a34a" opacity=".75"/>
+  <rect x="286" y="150" width="48" height="40" rx="7" fill="#f97316"/>
+  <rect x="344" y="128" width="48" height="70" rx="7" fill="#f97316" opacity=".8"/>
+  <rect x="400" y="176" width="40" height="40" rx="7" fill="#f97316" opacity=".6"/>
+  <path d="M184 139l6 6 12-12" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="295" y="250" width="10" height="40" fill="#cbd5e1"/>
+
+  <!-- table -->
+  <ellipse cx="300" cy="350" rx="210" ry="46" fill="#312e81"/>
+  <ellipse cx="300" cy="342" rx="210" ry="46" fill="#4338ca"/>
+  <rect x="250" y="318" width="44" height="28" rx="4" fill="#e0e7ff"/>
+  <rect x="320" y="326" width="36" height="22" rx="4" fill="#fff"/>
+  <circle cx="400" cy="336" r="9" fill="#fde68a"/>
+
+  <!-- people -->
+  <g>
+    <circle cx="120" cy="252" r="22" fill="#fcd34d"/>
+    <path d="M86 320c0-30 15-46 34-46s34 16 34 46z" fill="#f97316"/>
+  </g>
+  <g>
+    <circle cx="200" cy="268" r="20" fill="#a16207"/>
+    <path d="M168 330c0-28 14-42 32-42s32 14 32 42z" fill="#16a34a"/>
+  </g>
+  <g>
+    <circle cx="400" cy="268" r="20" fill="#fbbf24"/>
+    <path d="M368 330c0-28 14-42 32-42s32 14 32 42z" fill="#6366f1"/>
+  </g>
+  <g>
+    <circle cx="480" cy="252" r="22" fill="#78350f"/>
+    <path d="M446 320c0-30 15-46 34-46s34 16 34 46z" fill="#ec4899"/>
+  </g>
+
+  <!-- clock badge -->
+  <circle cx="500" cy="150" r="34" fill="#fff" stroke="#4f46e5" stroke-width="4"/>
+  <path d="M500 130v20l14 9" stroke="#4f46e5" stroke-width="4" fill="none" stroke-linecap="round"/>
+</svg>
