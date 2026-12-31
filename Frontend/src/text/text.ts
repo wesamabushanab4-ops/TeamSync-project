@@ -5,14 +5,14 @@ const text = {
     "nav.meetings": "Meetings",
     "nav.add": "Add Meeting",
     "nav.about": "About",
-    "app.name": "Wesam's Project",
-    "footer": "Wesam's Project · Development-team meeting management",
+    "app.name": "TeamSync",
+    "footer": "TeamSync · Development-team meeting management",
 
     "home.badge": "Meeting management for dev teams",
     "home.title": "Keep every development team",
     "home.titleHighlight": "in sync",
     "home.intro":
-        "Wesam's Project helps a high-tech company organize the meetings of its development groups. Pick a team to see its schedule, book a room for a new meeting, update details when plans change, and clear out meetings that were cancelled, all from one clean dashboard.",
+        "TeamSync helps a high-tech company organize the meetings of its development groups. Pick a team to see its schedule, book a room for a new meeting, update details when plans change, and clear out meetings that were cancelled, all from one clean dashboard.",
     "home.viewMeetings": "View meetings",
     "home.schedule": "Schedule a meeting",
     "home.imgAlt": "Illustration of a team meeting around a board with a calendar",
@@ -23,9 +23,9 @@ const text = {
     "home.f3.title": "At a glance",
     "home.f3.text": "Upcoming meetings in orange, past ones in green, with durations and a team dashboard.",
 
-    "about.title": "About Wesam's Project",
+    "about.title": "About TeamSync",
     "about.text":
-        "Wesam's Project is a meeting-management system for the development groups of a high-tech company. Each group (for example the UI Team, Mobile Team or React Team) has its own list of meetings. For every meeting the system stores the start and end time, a description and the meeting room. You can browse, search and filter meetings by group, add new ones, update existing ones and delete meetings that are no longer needed. Upcoming meetings appear in orange and past meetings in green, every meeting shows its duration, and the system stops two meetings from booking the same room at the same time.",
+        "TeamSync is a meeting-management system for the development groups of a high-tech company. Each group (for example the UI Team, Mobile Team or React Team) has its own list of meetings. For every meeting the system stores the start and end time, a description and the meeting room. You can browse, search and filter meetings by group, add new ones, update existing ones and delete meetings that are no longer needed. Upcoming meetings appear in orange and past meetings in green, every meeting shows its duration, and the system stops two meetings from booking the same room at the same time.",
     "about.db.title": "Database",
     "about.db.text": "MongoDB with two collections: groups and meetings (meeting.groupId → group._id).",
     "about.be.title": "Backend",
@@ -34,7 +34,7 @@ const text = {
     "about.fe.text": "React + TypeScript with Vite, React Router, Axios and Tailwind CSS (shadcn/ui-style components).",
     "about.devName": "Wesam Gadban",
     "about.devRole": "Full-Stack Developer · John Bryce student",
-    "about.devBio": "I built Wesam's Project as a full-stack project: a MongoDB database, a Node.js REST API and a React client.",
+    "about.devBio": "I built TeamSync so development teams can book meeting rooms without double-booking, even when two people book at the same moment. It runs on React, Node.js and MongoDB.",
 
     "dash.title": "Dashboard",
     "dash.subtitle": "An overview of meetings across all development groups.",

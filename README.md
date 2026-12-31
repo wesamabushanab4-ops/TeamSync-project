@@ -1,4 +1,4 @@
-# Wesam's Project: Development-Team Meetings
+# TeamSync: Development-Team Meetings
 
 Full-stack meeting manager for the development groups of a high-tech company.
 
